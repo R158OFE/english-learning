@@ -1,0 +1,32 @@
+{
+  "entities": {
+    "Vocab": {
+      "path": "users/{userId}/vocabulary/{vocabId}",
+      "properties": {
+        "userId": { "type": "string" },
+        "word": { "type": "string" },
+        "meaningVi": { "type": "string" },
+        "mastered": { "type": "boolean" },
+        "createdAt": { "type": "timestamp" }
+      }
+    },
+    "ExamHistory": {
+      "path": "users/{userId}/exams/{examId}",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "score": { "type": "integer" },
+        "createdAt": { "type": "timestamp" }
+      }
+    },
+    "FarmState": {
+      "path": "users/{userId}/farm/state",
+      "properties": {
+        "userId": { "type": "string" },
+        "coins": { "type": "integer" },
+        "level": { "type": "integer" },
+        "updatedAt": { "type": "timestamp" }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "English Studio",
+  "description": "Ứng dụng học tiếng Anh cá nhân tích hợp AI (Reading, Listening, Speaking, Writing, Grammar, Từ vựng, Luyện đề) và nông trại 2D Pixel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
